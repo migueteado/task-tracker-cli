@@ -2,6 +2,8 @@
 
 A simple command-line task manager written in Go. Tasks are persisted locally in a `tasks.json` file in your working directory.
 
+Project page: https://roadmap.sh/projects/task-tracker
+
 ## Requirements
 
 - Go 1.21+
@@ -81,11 +83,11 @@ task-cli version
 
 ## Task statuses
 
-| Status        | Description                  |
-|---------------|------------------------------|
-| `todo`        | Not yet started (default)    |
-| `in-progress` | Currently being worked on    |
-| `done`        | Completed                    |
+| Status        | Description               |
+| ------------- | ------------------------- |
+| `todo`        | Not yet started (default) |
+| `in-progress` | Currently being worked on |
+| `done`        | Completed                 |
 
 ## Example session
 
