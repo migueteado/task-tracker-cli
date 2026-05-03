@@ -28,6 +28,6 @@ func PrintUsageHelp(name string) {
 			return
 		}
 	}
-	fmt.Fprint(os.Stderr, "unknown command: %q\n", name)
+	fmt.Printf("unknown command: %q\n", name)
 	os.Exit(1)
 }

@@ -3,6 +3,8 @@ package cmd
 import (
 	"fmt"
 	"os"
+
+	"github.com/migueteado/task-tracker-cli/task"
 )
 
 func Execute() {
@@ -19,6 +21,14 @@ func Execute() {
 		fmt.Println("task-cli v1.0.0")
 	case "help":
 		Help(os.Args)
+	case "add":
+		task.RunAdd(os.Args[2:])
+	case "delete":
+		task.RunDelete(os.Args[2:])
+	case "update":
+		task.RunUpdate(os.Args[2:])
+	case "list":
+		task.RunList(os.Args[2:])
 	default:
 		fmt.Fprintf(os.Stderr, "unknown command: %s\n", os.Args[1])
 		os.Exit(1)

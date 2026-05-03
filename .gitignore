@@ -1,0 +1,21 @@
+# Compiled binaries
+task_cli
+task-cli
+*.exe
+*.out
+
+# Runtime data
+tasks.json
+
+# Go build artifacts
+/vendor/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
